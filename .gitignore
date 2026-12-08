@@ -1,0 +1,25 @@
+.idea/
+.venv/
+...
+
+# Окружение
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Секреты и ОС
+.env
+.DS_Store
+Thumbs.db
+
+# Данные (обработанные), но папку raw оставляем!
+data/processed/*
+!data/processed/.gitkeep

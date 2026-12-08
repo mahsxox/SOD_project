@@ -1,0 +1,161 @@
+[
+  {
+    "id": 1000171071,
+    "title": "Системный аналитик",
+    "company": "Aston",
+    "salary": "",
+    "skills": [
+      "SQL",
+      "1C: ERP",
+      "Microsoft SQL",
+      "WMS"
+    ],
+    "qualification": "Middle",
+    "employment": "full_time",
+    "remote": false,
+    "published": "2026-12-08T15:18:02+03:00",
+    "url": "https://career.habr.com/vacancies/1000171071"
+  },
+  {
+    "id": 1000166519,
+    "title": "1C Developer",
+    "company": "Aston",
+    "salary": "от 70 000 до 104 000 ₽",
+    "skills": [
+      "Разработка под 1С"
+    ],
+    "qualification": "Middle",
+    "employment": "full_time",
+    "remote": true,
+    "published": "2026-12-08T14:45:29+03:00",
+    "url": "https://career.habr.com/vacancies/1000166519"
+  },
+  {
+    "id": 1000168838,
+    "title": "1С разработчик",
+    "company": "Джетлин",
+    "salary": "",
+    "skills": [
+      "Разработка под 1С",
+      "Git",
+      "Agile",
+      "Разработка CRM"
+    ],
+    "qualification": "Senior",
+    "employment": "full_time",
+    "remote": true,
+    "published": "2026-12-08T14:30:32+03:00",
+    "url": "https://career.habr.com/vacancies/1000168838"
+  },
+  {
+    "id": 1000170238,
+    "title": "Data Analyst",
+    "company": "Top Selection",
+    "salary": "от 265 000 до 280 000 ₽",
+    "skills": [
+      "SQL",
+      "Python"
+    ],
+    "qualification": "Senior",
+    "employment": "full_time",
+    "remote": true,
+    "published": "2026-12-08T14:08:41+03:00",
+    "url": "https://career.habr.com/vacancies/1000170238"
+  },
+  {
+    "id": 1000170237,
+    "title": "Специалист по закупкам",
+    "company": "Skoltech",
+    "salary": "",
+    "skills": [
+      "1C: ERP",
+      "Ведение переговоров",
+      "Планирование"
+    ],
+    "qualification": null,
+    "employment": "full_time",
+    "remote": false,
+    "published": "2026-12-08T14:08:34+03:00",
+    "url": "https://career.habr.com/vacancies/1000170237"
+  },
+  {
+    "id": 1000170963,
+    "title": "Бизнес-аналитик",
+    "company": "Aston",
+    "salary": "до 348 000 ₽",
+    "skills": [
+      "SQL",
+      "Jira",
+      "Confluence"
+    ],
+    "qualification": null,
+    "employment": "full_time",
+    "remote": true,
+    "published": "2026-12-08T13:54:50+03:00",
+    "url": "https://career.habr.com/vacancies/1000170963"
+  },
+  {
+    "id": 1000168457,
+    "title": "Инженер-программист 1С",
+    "company": "Oxygen Data Centers & Clouds",
+    "salary": "",
+    "skills": [
+      "Разработка под 1С"
+    ],
+    "qualification": "Middle",
+    "employment": "full_time",
+    "remote": false,
+    "published": "2026-12-08T13:22:40+03:00",
+    "url": "https://career.habr.com/vacancies/1000168457"
+  },
+  {
+    "id": 1000170197,
+    "title": "Интернет-маркетолог (автозапчасти)",
+    "company": "ABS Group",
+    "salary": "",
+    "skills": [
+      "Яндекс.Метрика",
+      "Контекстная реклама"
+    ],
+    "qualification": null,
+    "employment": "full_time",
+    "remote": false,
+    "published": "2026-12-08T12:54:03+03:00",
+    "url": "https://career.habr.com/vacancies/1000170197"
+  },
+  {
+    "id": 1000168398,
+    "title": "Ищем Data Scientist",
+    "company": "Top Selection",
+    "salary": "",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "qualification": "Middle",
+    "employment": "full_time",
+    "remote": true,
+    "published": "2026-12-08T12:27:16+03:00",
+    "url": "https://career.habr.com/vacancies/1000168398"
+  },
+  {
+    "id": 1000169203,
+    "title": "Специалист по информационной безопасности",
+    "company": "ПлеядаТех",
+    "salary": "от 200 000 ₽",
+    "skills": [
+      "SIEM",
+      "Защита информации",
+      "Анализ угроз",
+      "Персональные данные",
+      "Разработка систем защиты информации",
+      "Docker",
+      "Kubernetes"
+    ],
+    "qualification": "Senior",
+    "employment": "full_time",
+    "remote": false,
+    "published": "2026-12-08T12:08:48+03:00",
+    "url": "https://career.habr.com/vacancies/1000169203"
+  }
+]
